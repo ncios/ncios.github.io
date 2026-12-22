@@ -1,0 +1,56 @@
+Package: com.nextctl.essentials
+Name: Next Controller Essentials
+Version: 1.0.0
+Architecture: iphoneos-arm
+Section: System
+Maintainer: Next Controller
+Author: Next Controller
+Description: Everything a phone needs before Next Controller adds it: SSH, sudo and the command-line tools its scripts use.
+Depends: firmware (>= 15.0), openssh, sudo, uikittools, uikittools-extra, plutil, sqlite3, jq, coreutils, file, tar, zip, unzip, rsync, ldid, launchctl, dpkg
+Filename: debs/com.nextctl.essentials_1.0.0_iphoneos-arm.deb
+Size: 716
+MD5sum: 4528a49e74f676734f16b4f354a3f503
+SHA256: f5a7a7065afee1f5a0c1bc870433e35c9d69c4ff5be41017914fb5650ea2f9b6
+
+Package: com.nextctl.essentials
+Name: Next Controller Essentials
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: System
+Maintainer: Next Controller
+Author: Next Controller
+Description: Everything a phone needs before Next Controller adds it: SSH, sudo and the command-line tools its scripts use.
+Depends: firmware (>= 15.0), openssh, sudo, uikittools, uikittools-extra, plutil, sqlite3, jq, coreutils, file, tar, zip, unzip, rsync, ldid, launchctl, dpkg
+Filename: debs/com.nextctl.essentials_1.0.0_iphoneos-arm64.deb
+Size: 718
+MD5sum: da12a19df3b519278beb4c903f6f49a3
+SHA256: ca743b7ca871704e68225d1ed53f0ef3bf942fe9ea9f3011137ba7e4ed32c7fd
+
+Package: com.nextctl.ipa
+Name: Next Controller IPA Install
+Version: 1.0.0
+Architecture: iphoneos-arm
+Section: System
+Maintainer: Next Controller
+Author: Next Controller
+Description: Lets Next Controller scripts install .ipa files. Add the source https://cydia.akemi.ai/ first: it provides IPA Installer Console and AppSync Unified.
+Depends: com.nextctl.essentials, ai.akemi.appinst
+Filename: debs/com.nextctl.ipa_1.0.0_iphoneos-arm.deb
+Size: 662
+MD5sum: ebee742ce7d22526390119dcecee093c
+SHA256: 3af871dba348bbf77a8c910128a1562aeed1bfe28a36e197c819193b7ba320bb
+
+Package: com.nextctl.ipa
+Name: Next Controller IPA Install
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: System
+Maintainer: Next Controller
+Author: Next Controller
+Description: Lets Next Controller scripts install .ipa files. Add the source https://cydia.akemi.ai/ first: it provides IPA Installer Console and AppSync Unified.
+Depends: com.nextctl.essentials, ai.akemi.appinst
+Filename: debs/com.nextctl.ipa_1.0.0_iphoneos-arm64.deb
+Size: 662
+MD5sum: b70d01d3b26ff91db03c8beb3b5c462a
+SHA256: 10c0c1f51cca0c88e521b0af10e5d00d2573e541d571c38fd55c1ab9e3b2e5af
+
